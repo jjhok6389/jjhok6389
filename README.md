@@ -5,7 +5,7 @@
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&duration=2000&pause=1000&center=true&vCenter=true&width=600&height=50&lines=Hello+World!+%F0%9F%91%8B;Kim+Dae-ho;Full-Stack+Developer" alt="Typing SVG" />
   </a>
 
-  <p>🚀 Turning Complexity into Simplicity</p>
+  <p>수많은 도전을 수상으로 증명한 풀스택 개발자 김대호</p>
 
 
 </div>
